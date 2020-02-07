@@ -5,6 +5,7 @@ On the Linux system, ensure that the own host's name in resolved by adding
 127.0.0.1	<HOSTNAME>.localdomain		<HOSTNAME>
 
 to the /etc/hosts file, and set up the environment with
+
 `
 export ROS_ROOT=/opt/ros
 export ROS_DISTRO=indigo
