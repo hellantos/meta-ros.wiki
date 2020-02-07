@@ -6,25 +6,25 @@ On the Linux system, ensure that the own host's name in resolved by adding
 
 to the /etc/hosts file, and set up the environment with
 
-`
-export ROS_ROOT=/opt/ros
 
-export ROS_DISTRO=indigo
+`export ROS_ROOT=/opt/ros`
 
-export ROS_PACKAGE_PATH=/opt/ros/indigo/share
+`export ROS_DISTRO=melodic`
 
-export PATH=$PATH:/opt/ros/indigo/bin
+`export ROS_PACKAGE_PATH=/opt/ros/melodic/share`
 
-export LD_LIBRARY_PATH=/opt/ros/indigo/lib
+`export PATH=$PATH:/opt/ros/melodic/bin`
 
-export PYTHONPATH=/opt/ros/indigo/lib/python2.7/site-packages
+`export LD_LIBRARY_PATH=/opt/ros/melodic/lib`
 
-export ROS_MASTER_URI=http://localhost:11311
+`export PYTHONPATH=/opt/ros/melodic/lib/python2.7/site-packages`
 
-export CMAKE_PREFIX_PATH=/opt/ros/indigo
+`export ROS_MASTER_URI=http://localhost:11311`
 
-touch /opt/ros/indigo/.catkin
-`
+`export CMAKE_PREFIX_PATH=/opt/ros/melodic`
+
+`touch /opt/ros/melodic/.catkin`
+
 
 
 Finally, you can start roscore with
